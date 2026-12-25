@@ -15,7 +15,7 @@ This project focuses on capturing and analyzing network traffic using Wireshark 
 
 ## Lab Environment
 
-| Component | Details |
+| **Component** | **Details** |
 |---|---|
 | Operating System | Kali Linux |
 | Analysis Tool | Wireshark |
@@ -72,55 +72,53 @@ Network traffic analysis is an important skill for SOC Analysts. Wireshark can h
 
 This lab provided a foundation for understanding network monitoring and packet-level security analysis.
 
-
 ## Evidence
 
-## Evidence
-
-The following screenshots demonstrate live network traffic captured using Wireshark in Kali Linux while browsing websites.
+The following screenshots demonstrate live network traffic captured using Wireshark in Kali Linux while browsing websites. Different display filters were applied to observe network protocols and communication.
 
 ### 1. Wireshark Interface
 
-[View Wireshark Interface](./Wireshark%20Interface.png)
+[View Full Screenshot](https://github.com/ahmadharoon1/cybersecurity-portfolio/blob/main/Analysis-Wireshark/Wireshark%20Interface.png)
 
-![Wireshark Interface](./Wireshark%20Interface.png)
+![Wireshark Interface](https://github.com/ahmadharoon1/cybersecurity-portfolio/raw/main/Analysis-Wireshark/Wireshark%20Interface.png)
 
 ### 2. Live Network Traffic
 
-[View Live Traffic](./Live%20Traffic.png)
+[View Full Screenshot](https://github.com/ahmadharoon1/cybersecurity-portfolio/blob/main/Analysis-Wireshark/Live%20Traffic.png)
 
-![Live Traffic](./Live%20Traffic.png)
+![Live Network Traffic](https://github.com/ahmadharoon1/cybersecurity-portfolio/raw/main/Analysis-Wireshark/Live%20Traffic.png)
 
 ### 3. DNS Traffic Analysis
 
-[View DNS Screenshot](./dns.png)
+[View Full Screenshot](https://github.com/ahmadharoon1/cybersecurity-portfolio/blob/main/Analysis-Wireshark/dns.png)
 
-![DNS Traffic](./dns.png)
+![DNS Traffic](https://github.com/ahmadharoon1/cybersecurity-portfolio/raw/main/Analysis-Wireshark/dns.png)
 
 ### 4. HTTP Traffic Analysis
 
-[View HTTP Screenshot](./http.png)
+[View Full Screenshot](https://github.com/ahmadharoon1/cybersecurity-portfolio/blob/main/Analysis-Wireshark/http.png)
 
-![HTTP Traffic](./http.png)
+![HTTP Traffic](https://github.com/ahmadharoon1/cybersecurity-portfolio/raw/main/Analysis-Wireshark/http.png)
 
 ### 5. TLS Traffic Analysis
 
-[View TLS Screenshot](./tls.png)
+[View Full Screenshot](https://github.com/ahmadharoon1/cybersecurity-portfolio/blob/main/Analysis-Wireshark/tls.png)
 
-![TLS Traffic](./tls.png)
+![TLS Traffic](https://github.com/ahmadharoon1/cybersecurity-portfolio/raw/main/Analysis-Wireshark/tls.png)
 
 ### 6. TCP Traffic Analysis
 
-[View TCP Screenshot](./tcp.png)
+[View Full Screenshot](https://github.com/ahmadharoon1/cybersecurity-portfolio/blob/main/Analysis-Wireshark/tcp.png)
 
-![TCP Traffic](./tcp.png)
+![TCP Traffic](https://github.com/ahmadharoon1/cybersecurity-portfolio/raw/main/Analysis-Wireshark/tcp.png)
+
 ## Project Status
 
 **Completed — Beginner-Level Practical Lab**
 
 ## Author
 
-Ahmad Haroon
+**Ahmad Haroon**
 
 BS Cyber Security Student  
 Abasyn University Peshawar

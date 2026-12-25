@@ -75,43 +75,45 @@ This lab provided a foundation for understanding network monitoring and packet-l
 
 ## Evidence
 
-The following screenshots demonstrate live network traffic captured using Wireshark in Kali Linux while browsing websites. Different display filters were applied to observe and analyze network protocols and communication.
+## Evidence
 
-### 1. Live Network Traffic Capture
-Shows packets captured during normal web browsing.
+The following screenshots demonstrate live network traffic captured using Wireshark in Kali Linux while browsing websites.
 
-### 2. TCP Traffic Analysis
-Displays TCP packets to observe network connections and communication.
+### 1. Wireshark Interface
 
-### 3. DNS Traffic Filtering
-Shows DNS packets generated during website name resolution.
+[View Wireshark Interface](./Wireshark%20Interface.png)
 
-### 4. HTTP / HTTPS Traffic Analysis
-Demonstrates filtering and observing web-related network traffic.
+![Wireshark Interface](./Wireshark%20Interface.png)
 
-### 5.TCP Filters
-Shows how display filters help isolate specific network traffic for analysis.
+### 2. Live Network Traffic
 
-These screenshots provide practical evidence of packet capture, traffic filtering, and basic network monitoring skills relevant to SOC Analyst work.
+[View Live Traffic](./Live%20Traffic.png)
 
-### Wireshark Screenshots
+![Live Traffic](./Live%20Traffic.png)
 
-#### 1. Wireshark Interface
+### 3. DNS Traffic Analysis
 
-(Wireshark Interface.png)
+[View DNS Screenshot](./dns.png)
 
-#### 2.Live Network Traffic Capture
-(Live Traffic.png)
+![DNS Traffic](./dns.png)
 
-#### 3. DNS Traffic Filtering
-(dns.png)
+### 4. HTTP Traffic Analysis
 
-#### 4. HTTP / HTTPS Traffic Analysis
-(http.png)
-(tls.png)
+[View HTTP Screenshot](./http.png)
 
-#### 5. Wireshark Display Filters
-(tcp.png)
+![HTTP Traffic](./http.png)
+
+### 5. TLS Traffic Analysis
+
+[View TLS Screenshot](./tls.png)
+
+![TLS Traffic](./tls.png)
+
+### 6. TCP Traffic Analysis
+
+[View TCP Screenshot](./tcp.png)
+
+![TCP Traffic](./tcp.png)
 ## Project Status
 
 **Completed — Beginner-Level Practical Lab**

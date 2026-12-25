@@ -72,9 +72,6 @@ Network traffic analysis is an important skill for SOC Analysts. Wireshark can h
 
 This lab provided a foundation for understanding network monitoring and packet-level security analysis.
 
-## Evidence
-
-## Evidence
 
 ## Evidence
 

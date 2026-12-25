@@ -93,6 +93,24 @@ Demonstrates filtering and observing web-related network traffic.
 Shows how display filters help isolate specific network traffic for analysis.
 
 These screenshots provide practical evidence of packet capture, traffic filtering, and basic network monitoring skills relevant to SOC Analyst work.
+
+### Wireshark Screenshots
+
+#### 1. Live Network Traffic Capture
+
+![Live Traffic](Screenshot%202026-12-24%20103928.png)
+
+#### 2. TCP Traffic Analysis
+![TCP Filter](Screenshot%202026-12-24%20104131.png)
+
+#### 3. DNS Traffic Filtering
+![DNS Filter](Screenshot%202026-12-24%20105358.png)
+
+#### 4. HTTP / HTTPS Traffic Analysis
+![HTTP HTTPS Filter](Screenshot%202026-12-24%20105522.png)
+
+#### 5. Wireshark Display Filters
+![Display Filters](Screenshot%202026-12-24%20105856.png)
 ## Project Status
 
 **Completed — Beginner-Level Practical Lab**

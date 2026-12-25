@@ -75,7 +75,7 @@ Abasyn University Peshawar
 
 ## Contact
 
-GitHub: []  
+GitHub: [https://github.com/ahmadharoon1]  
 LinkedIn: [https://www.linkedin.com/in/ahmad-haroon-aaa34238b/]  
 Email: [ah6302418@gmail.com]
 

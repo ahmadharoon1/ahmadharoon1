@@ -74,8 +74,28 @@ This lab provided a foundation for understanding network monitoring and packet-l
 
 ## Evidence
 
-Screenshots of the Wireshark interface, captured packets, protocol filters, and packet details will be added to this section.
+## Evidence
 
+## Evidence
+
+The following screenshots demonstrate live network traffic captured using Wireshark in Kali Linux while browsing websites. Different display filters were applied to observe and analyze network protocols and communication.
+
+### 1. Live Network Traffic Capture
+Shows packets captured during normal web browsing.
+
+### 2. TCP Traffic Analysis
+Displays TCP packets to observe network connections and communication.
+
+### 3. DNS Traffic Filtering
+Shows DNS packets generated during website name resolution.
+
+### 4. HTTP / HTTPS Traffic Analysis
+Demonstrates filtering and observing web-related network traffic.
+
+### 5. Wireshark Display Filters
+Shows how display filters help isolate specific network traffic for analysis.
+
+These screenshots provide practical evidence of packet capture, traffic filtering, and basic network monitoring skills relevant to SOC Analyst work.
 ## Project Status
 
 **Completed — Beginner-Level Practical Lab**

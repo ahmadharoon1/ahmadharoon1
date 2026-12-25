@@ -96,11 +96,11 @@ These screenshots provide practical evidence of packet capture, traffic filterin
 
 ### Wireshark Screenshots
 
-#### 1. Live Network Traffic Capture
+#### 1. Wireshark Interface
 
 ![Live Traffic](Screenshot%202026-12-24%20103928.png)
 
-#### 2. TCP Traffic Analysis
+#### 2.Live Network Traffic Capture
 ![TCP Filter](Screenshot%202026-12-24%20104131.png)
 
 #### 3. DNS Traffic Filtering
